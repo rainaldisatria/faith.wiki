@@ -1,4 +1,3 @@
-# Dialogue System
 ## Overview
 ![Dialogue UML](https://user-images.githubusercontent.com/57592497/104915948-f4790a00-59c3-11eb-837f-00c6e5d21048.png) <br />
 Dialogue System is one of the key features of this game. Useful for interacting or talking with NPCs (non-playable character).
